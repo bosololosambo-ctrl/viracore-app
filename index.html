@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self' https://*.workers.dev; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0B0B0F">
+<title>ViraCore</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>ViraCore</h1><button id="cfg">Clés API</button></header>
+<main id="app"></main>
+<div id="toast" role="status"></div>
+<nav>
+<button data-view="home">Accueil</button>
+<button data-view="ia">Analyse IA</button>
+<button data-view="plan">Planning</button>
+<button data-view="profil">Profil</button>
+</nav>
+<script src="app.js" defer></script>
+</body>
+</html>
